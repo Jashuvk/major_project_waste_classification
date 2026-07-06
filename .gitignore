@@ -42,6 +42,11 @@ wheels/
 .DS_Store
 Thumbs.db
 
+# Large media files
+*.mp4
+*.mov
+*.avi
+
 # Uploads
 static/uploads/*
 !static/uploads/.gitkeep
